@@ -29,13 +29,15 @@ enable_testing()
 add_executable(tides_tests tests/tides_tests.cpp src/resources.qrc)
 target_link_libraries(tides_tests PRIVATE tides_core Qt6::Test)
 add_test(NAME tides_tests COMMAND tides_tests)
-set_tests_properties(tides_tests PROPERTIES ENVIRONMENT QT_QPA_PLATFORM=offscreen TIMEOUT 120)
+# The sun tests check Berlin's almanac times, so they run on Berlin's clock
+# wherever the machine is.
+set_tests_properties(tides_tests PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen;TZ=Europe/Berlin" TIMEOUT 120)
 
 # The rotation's rules and the daemon, with no window.
 add_executable(engine_tests tests/engine_tests.cpp)
 target_link_libraries(engine_tests PRIVATE tides_core Qt6::Test)
 add_test(NAME engine_tests COMMAND engine_tests)
-set_tests_properties(engine_tests PROPERTIES ENVIRONMENT QT_QPA_PLATFORM=offscreen)
+set_tests_properties(engine_tests PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen;TZ=Europe/Berlin")
 
 # The bar plugin's status reading, in the JavaScript it is written in.
 add_test(NAME plugin_model COMMAND node ${CMAKE_SOURCE_DIR}/tests/plugin_model.test.js)

@@ -63,11 +63,11 @@ tides list [--json]
 
 ## Installing
 
-You need Qt 6 (`qt6-base`, `qt6-declarative`, `qt6-svg`) and CMake; Node.js runs
-the bar button's tests.
+You need Qt 6 (`qt6-base`, `qt6-declarative`, `qt6-multimedia`, `qt6-svg`),
+FFmpeg for the wallpaper previews, and CMake; Node.js runs the bar button's tests.
 
 ```
-sudo pacman -S --needed base-devel cmake qt6-base qt6-declarative qt6-svg nodejs
+sudo pacman -S --needed base-devel cmake qt6-base qt6-declarative qt6-multimedia qt6-svg ffmpeg nodejs
 git clone https://github.com/Alleriel/tides.git
 cd tides
 bin/build
