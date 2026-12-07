@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "alleriel.tides",
+  "name": "Tides",
+  "version": "1.0.0",
+  "author": "Alleriel",
+  "description": "Wallpaper rotation: what's on, next, pause, keep it an hour, and which presets play",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Tides",
+    "description": "Controls for the Tides wallpaper rotation",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

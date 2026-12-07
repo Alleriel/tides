@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="AddDialog.qml">AddDialog.qml</file>
+        <file alias="Chip.qml">Chip.qml</file>
+        <file alias="DayLine.qml">DayLine.qml</file>
+        <file alias="EmojiPicker.qml">EmojiPicker.qml</file>
+        <file alias="Glyph.qml">Glyph.qml</file>
+        <file alias="IconButton.qml">IconButton.qml</file>
+        <file alias="ItemCard.qml">ItemCard.qml</file>
+        <file alias="LibraryPage.qml">LibraryPage.qml</file>
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="MinutesStepper.qml">MinutesStepper.qml</file>
+        <file alias="NavRow.qml">NavRow.qml</file>
+        <file alias="NowPage.qml">NowPage.qml</file>
+        <file alias="NumberBadge.qml">NumberBadge.qml</file>
+        <file alias="PillButton.qml">PillButton.qml</file>
+        <file alias="PresetPage.qml">PresetPage.qml</file>
+        <file alias="SeasonDate.qml">SeasonDate.qml</file>
+        <file alias="SectionTitle.qml">SectionTitle.qml</file>
+        <file alias="SettingsPage.qml">SettingsPage.qml</file>
+        <file alias="WallpaperThumb.qml">WallpaperThumb.qml</file>
+        <file alias="tides.svg">../share/tides.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Tides
+GenericName=Wallpaper rotation
+Comment=Rotate your moving wallpapers by season and time of day
+Exec=tides open
+Icon=tides
+Terminal=false
+Categories=Utility;Settings;DesktopSettings;
+Keywords=wallpaper;background;rotation;season;sunset;
+StartupWMClass=tides
